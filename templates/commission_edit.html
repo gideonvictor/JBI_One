@@ -40,7 +40,7 @@
     </form>
     {% for c in commission_lines_for_job %}
     <tr>
-      <td>$ {{ '%.2f'|format(c.commission_amount|float) }}</td>
+      <td>$ {{ '{:,.2f}'.format(c.commission_amount|float) }}</td>
       <td>{{ c.date_commission }}</td>
       <td>
         <div class="btn-group-vertical">

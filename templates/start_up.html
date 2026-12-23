@@ -11,7 +11,7 @@
     {% for su in start_ups_for_job %}
     <tr>
       <td>{{ su[1] or 'Unknown' }}</td>
-      <td>$ {{ '%.2f'|format(su[0].job_start_up|float) }}</td>
+      <td>$ {{ '{:,.2f}'.format(su[0].job_start_up|float) }}</td>
       <td>{{ su[0].job_start_up_date }}</td>
       <td>
         <form
